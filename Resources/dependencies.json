@@ -1,0 +1,100 @@
+{
+  "target": "Local macOS arm64 application; minimum macOS 26 (including bundled Homebrew zstd, support libraries, and bzip3).",
+  "quarantine": "LSFileQuarantineEnabled=false; extracted outputs sanitized by ArchiverCore before publication",
+  "download": {
+    "url": "https://github.com/ip7z/7zip/releases/download/26.05/7z2605-mac.tar.xz",
+    "sha256": "12ef6830317743cfd3f0ab1724bde43fcc270d8b6d8564f8c12c2a2b7f993570"
+  },
+  "dependencies": [
+    {
+      "name": "7zip",
+      "version": "26.05",
+      "file": "Tools/7zz",
+      "distribution": "https://github.com/ip7z/7zip/releases/download/26.05/7z2605-mac.tar.xz",
+      "source": "https://github.com/ip7z/7zip/releases/download/26.05/7z2605-src.7z",
+      "original_sha256": "8e495531e1b2b8cb169ca583493922d4ab386007756418c15b95f07f642c35fb",
+      "relocated_unsigned_sha256": "8e495531e1b2b8cb169ca583493922d4ab386007756418c15b95f07f642c35fb",
+      "bundled_sha256": "77c49c05ebe50de5c6720a1a4f1a07dcecfd3bb780eadf9c5295ce88c60323f7"
+    },
+    {
+      "name": "zstd",
+      "version": "1.5.7_1",
+      "file": "Tools/zstd",
+      "distribution": "https://formulae.brew.sh/formula/zstd",
+      "source": "https://github.com/facebook/zstd/releases/tag/v1.5.7",
+      "original_sha256": "9b5676aae3cb048cf68e2b40c543d9523db3b4cb911b31861bd5f4fcb050c4b6",
+      "relocated_unsigned_sha256": "b26485bedb8fefadb53d92d404def14a6368655c808d39efc9cfcb2149dfb2a1",
+      "bundled_sha256": "d8b7883fa70ec3a0189a2750a037c6e7010ce1fe7192666202edd13d521fbd3d"
+    },
+    {
+      "name": "libzstd",
+      "version": "1.5.7",
+      "file": "Tools/libzstd.1.dylib",
+      "distribution": "https://formulae.brew.sh/formula/zstd",
+      "source": "https://github.com/facebook/zstd/releases/tag/v1.5.7",
+      "original_sha256": "602d50cbe6fad0f0da6d1b73284ae3f75316015aea482ebd55614b6df2406b43",
+      "relocated_unsigned_sha256": "71d3c0048110fa293971ed31d715b2f06e7a82a4155819b1a58cf1637501cf36",
+      "bundled_sha256": "438821f749b33727229c1188ab6df7dd7a61840bdec364e9970e04bd958b5350"
+    },
+    {
+      "name": "liblzma",
+      "version": "5.8.4",
+      "file": "Tools/liblzma.5.dylib",
+      "distribution": "https://formulae.brew.sh/formula/xz",
+      "source": "https://github.com/tukaani-project/xz/releases/tag/v5.8.4",
+      "original_sha256": "41cdf225f3e10fb54f952c8eca11c8a847d095470540dc42736ae7bd761beaa4",
+      "relocated_unsigned_sha256": "86fab69d286c1ff76602069c7e2f2c49764a81876f641bd23cc06a80abd85953",
+      "bundled_sha256": "652556c1a1af272715aabc978f0d9fce6c2378ba7c240c6d283e7ea059bafc43"
+    },
+    {
+      "name": "liblz4",
+      "version": "1.10.0",
+      "file": "Tools/liblz4.1.dylib",
+      "distribution": "https://formulae.brew.sh/formula/lz4",
+      "source": "https://github.com/lz4/lz4/releases/tag/v1.10.0",
+      "original_sha256": "eb5734d2edaf7e9aa64d03d0add9a9ac3656830d7acb14ff69a43b1d96ead0f5",
+      "relocated_unsigned_sha256": "4439a3cf92e41069ccbbe1acfe5dfea216d8a2ab4fe7008aadecabde759eb84c",
+      "bundled_sha256": "86e52c2df36b5fc5e90e2a5a3c601b9c1d7eff8b39fb9225c5c90d7a6e8b6cb6"
+    },
+    {
+      "name": "pigz",
+      "version": "2.8",
+      "file": "Tools/pigz",
+      "distribution": "https://zlib.net/pigz/pigz-2.8.tar.gz",
+      "source": "https://zlib.net/pigz/pigz-2.8.tar.gz",
+      "source_sha256": "eb872b4f0e1f0ebe59c9f7bd8c506c4204893ba6a8492de31df416f0d5170fd0",
+      "original_sha256": "49fc196b8fb1ab36e7b01e6adac7620eaa6ea43e77a9091c99359a4426e7114a",
+      "bundled_sha256": "1e828b0631c28d2d7b9dedf70d19f9773b4c51d85b323e8c91cc3077911d3073",
+      "build": "clang -O3 -arch arm64 -mmacosx-version-min=26.0; upstream Makefile; Apple libz and libSystem",
+      "source_modifications": "None",
+      "build_script": "Scripts/build-parallel-tools.sh"
+    },
+    {
+      "name": "pbzip2",
+      "version": "1.1.13",
+      "file": "Tools/pbzip2",
+      "distribution": "https://launchpad.net/pbzip2/1.1/1.1.13/+download/pbzip2-1.1.13.tar.gz",
+      "source": "https://launchpad.net/pbzip2/1.1/1.1.13/+download/pbzip2-1.1.13.tar.gz",
+      "source_sha256": "8fd13eaaa266f7ee91f85c1ea97c86d9c9cc985969db9059cdebcb1e1b7bdbe6",
+      "original_sha256": "403bb9fc28a6f22c45ef7022673c2640db0a190ef5a53c0fc764e4098ffc5bbd",
+      "bundled_sha256": "c08753c15b2bd7d3b58bdcd1b40789fcde1b78a3698ecb22f51d84d2d028c22e",
+      "build": "clang++ -O2 -std=c++98 -arch arm64 -mmacosx-version-min=26.0; upstream Makefile and pthread/large-file/stack flags; Apple libbz2/libc++/libSystem",
+      "source_modifications": "None",
+      "build_script": "Scripts/build-parallel-tools.sh"
+    },
+    {
+      "name": "bzip3",
+      "version": "1.5.5",
+      "file": "Tools/bzip3",
+      "distribution": "https://github.com/iczelia/bzip3/releases/download/1.5.5/bzip3-1.5.5.tar.gz",
+      "source": "https://github.com/iczelia/bzip3/releases/download/1.5.5/bzip3-1.5.5.tar.gz",
+      "source_sha256": "dc3bd8237178e1a2b99d8dcf1f4aeb3593c723788a9863606e121b40784e596d",
+      "original_sha256": "cd4d2c385abfe668af932fd2751e0cb51bf50feea9f2890fc20a399d81197dc2",
+      "bundled_sha256": "f6bbf1a47881704c2e1b1292b3f801c75c768cb4016d9c449d08aac352f9a829",
+      "build": "clang -O3 -arch arm64 -mmacosx-version-min=26.0; upstream configure --disable-shared --enable-static and Makefile; static libbzip3; Apple libSystem",
+      "source_modifications": "None",
+      "build_script": "Scripts/build-parallel-tools.sh"
+    }
+  ],
+  "runtime": "Bundled tools use only colocated libraries and Apple system libraries. Archiver uses /usr/bin/tar for TAR containers."
+}

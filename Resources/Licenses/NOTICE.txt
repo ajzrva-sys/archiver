@@ -1,0 +1,56 @@
+Archiver bundled dependency notices
+====================================
+
+7-Zip 26.05, Copyright (C) 1999-2026 Igor Pavlov
+Main license: GNU LGPL version 2.1 or later, plus BSD components and the unRAR
+restriction detailed in 7-Zip-License.txt. Complete LGPL text: LGPL-2.1.txt.
+This is an independent unmodified command-line tool; Archiver invokes it as a
+separate process. You may replace the tool with a compatible version.
+Official distribution: https://www.7-zip.org/download.html
+Corresponding source: https://github.com/ip7z/7zip/releases/download/26.05/7z2605-src.7z
+
+Zstandard 1.5.7, Copyright (c) Meta Platforms, Inc. and affiliates
+Distributed under the BSD license in Zstandard-BSD-License.txt.
+The upstream alternative GPLv2 text is also included for completeness.
+Corresponding source: https://github.com/facebook/zstd/releases/tag/v1.5.7
+
+XZ liblzma 5.8.4, authors identified in XZ-COPYING.txt
+Distributed under the 0BSD license in XZ-0BSD.txt.
+Corresponding source: https://github.com/tukaani-project/xz/releases/tag/v5.8.4
+
+LZ4 library 1.10.0, Copyright (c) 2011-2020 Yann Collet
+Distributed under the BSD 2-Clause license in LZ4-BSD-License.txt.
+Repository licensing information is included in LZ4-License.txt.
+Corresponding source: https://github.com/lz4/lz4/releases/tag/v1.10.0
+
+The zstd executable and three libraries were copied from the local Homebrew
+installation. Load commands were changed to use adjacent bundled libraries;
+tools were then signed locally. No Homebrew installation is needed at runtime.
+These Homebrew binaries require macOS 26 or later.
+Exact binary hashes and pinned versions are recorded in ../dependencies.json.
+No bundled third-party code is linked into the Archiver executable.
+
+pigz 2.8, Copyright Mark Adler
+Distributed under the zlib-style license in Pigz-License.txt. The included
+Zopfli component is Copyright 2011 Google Inc.; its Apache License 2.0 text
+is included in Pigz-Zopfli-Apache-2.0.txt.
+Source: https://zlib.net/pigz/pigz-2.8.tar.gz
+
+pbzip2 1.1.13, Copyright (C) 2003-2011 Jeff Gilchrist
+Distributed under the permissive license in Pbzip2-License.txt.
+Source: https://launchpad.net/pbzip2/1.1/1.1.13/+download/pbzip2-1.1.13.tar.gz
+
+pigz and pbzip2 are built from unmodified pinned upstream source for arm64
+macOS 26 with Apple clang. pbzip2 uses C++98 mode to compile its original
+source. Both link only Apple system libraries. Reproduction commands and
+verified source-download hashes are in Scripts/build-parallel-tools.sh and
+../dependencies.json. These are separate replaceable executables.
+
+bzip3 1.5.5, Copyright 2022-2025 Kamila Szewczyk
+The program is distributed under the GNU LGPL version 3 in Bzip3-LGPL-3.0.txt.
+The bundled Burrows-Wheeler transform (libsais) is Copyright 2021-2022 Ilya
+Grebnov and distributed under the Apache License 2.0 in
+Bzip3-libsais-Apache-2.0.txt. bzip3 as a whole is LGPLv3 only.
+This is an independent unmodified command-line tool; Archiver invokes it as a
+separate process. You may replace the tool with a compatible version.
+Source: https://github.com/iczelia/bzip3/releases/download/1.5.5/bzip3-1.5.5.tar.gz
